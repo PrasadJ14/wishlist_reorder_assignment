@@ -1,58 +1,78 @@
-Flutter Watchlist Reorder (BLoC)
+# 📈 Flutter Watchlist Reorder (BLoC)
 
-A simple Flutter app that displays a stock watchlist and allows reordering of stocks using drag and drop. State management is handled using the BLoC pattern.
+A simple Flutter app that shows a stock watchlist and allows users to **reorder stocks using drag & drop**, built using the **BLoC pattern**.
 
-Objective
+---
 
-Build a watchlist UI similar to a trading app
-Enable reordering of stocks
-Use BLoC for state management
-Use dummy data (no API integration)
+## 🎯 Objective
 
-Features
+* Build a watchlist UI (like a trading app)
+* Allow **reordering of stocks**
+* Manage state using **BLoC**
+* Use **dummy data (no API)**
 
-Display list of stocks with name, price, and change
-Drag and drop to reorder items
-State updates using BLoC
-Separation of data layer and UI
+---
 
-Project Structure
+## ✨ Features
 
+* View list of stocks (name, price, change)
+* Drag & drop to reorder
+* State handled using BLoC
+* Clean separation of data and UI
+
+---
+
+## 🏗 Structure
+
+```plaintext
 lib/
-├── data/
-│ ├── models/
-│ └── datasources/
-├── presentation/
-│ ├── bloc/
-│ └── screens/
+ ├── data/
+ │    ├── models/
+ │    └── datasources/
+ ├── presentation/
+ │    ├── bloc/
+ │    └── screens/
+```
 
-BLoC Flow
+---
 
-Events: LoadWatchlist, ReorderWatchlist
-State: WatchlistLoaded
-UI rebuilds automatically on state changes
+## 📦 Data
 
-Data
+* Uses local dummy JSON
+* Converted into `StockModel`
+* No backend used
 
-Uses local JSON as dummy data
-Parsed into StockModel
-No backend or API used
+---
 
-Coverage
+## ▶️ Run
 
-Watchlist UI implemented
-Reordering functionality implemented
-BLoC architecture used
-Dummy data structure maintained
+```bash
+flutter pub get
+flutter run
+```
 
-Notes
+---
 
-Multiple watchlists UI added based on reference video
-Currently uses a single BLoC instance, so data is shared across tabs
+## ✅ Covers
 
-Future Improvements
+* Watchlist UI ✔
+* Reordering ✔
+* BLoC usage ✔
+* Dummy data ✔
 
-Separate state for each watchlist
-Add API integration
-Add search and delete functionality
-Improve UI and animations
+---
+
+## ⚠️ Note
+
+* UI includes only single watchlist
+* Currently uses a single BLoC, so data is shared across tabs
+
+---
+
+## 🔮 Future Improvements
+
+* Separate data per watchlist
+* Add API integration
+* Add search & delete
+* Improve UI/animations
+
